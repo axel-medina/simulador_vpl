@@ -1,0 +1,7 @@
+Case = Suma simple
+input = 2 3
+output = 5
+
+Case = Con negativos
+input = -4 10
+output = 6
