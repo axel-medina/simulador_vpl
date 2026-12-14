@@ -20,7 +20,7 @@
 
 ## ✨ ¿Qué hace?
 
-Al VPL solo tenemos acceso cuando el profesor pone un ejercicio. Con este simulador podés practicar cuando quieras:
+Al VPL (Laboratorio Virtual de Programación) solo tenemos acceso cuando el profesor pone un ejercicio. Con este simulador podés practicar cuando quieras:
 
 | 1️⃣ 🤖 | 2️⃣ 💻 | 3️⃣ 🧪 | 4️⃣ 📊 |
 |:---:|:---:|:---:|:---:|
